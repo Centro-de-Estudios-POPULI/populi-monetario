@@ -5,14 +5,14 @@
     "fuente": "Banco Central de Bolivia (BCB) — Estadísticas Semanales",
     "unidad": "Millones de USD",
     "frecuencia": "Mensual + Semanal",
-    "ultimo_dato": "2026-10-S5",
-    "ultimo_mensual": "2026-09",
+    "ultimo_dato": "2026-11-S1",
+    "ultimo_mensual": "2026-10",
     "primer_dato": "1987-12",
-    "observaciones": 460,
-    "observaciones_mensuales": 455,
-    "ultimo_rin": 4068.47,
-    "ultimo_rib": 4068.47,
-    "var_12m_rin_pct": 26.1
+    "observaciones": 457,
+    "observaciones_mensuales": 456,
+    "ultimo_rin": 4066.14,
+    "ultimo_rib": 4066.14,
+    "var_12m_rin_pct": 24.7
   },
   "series": [
     {
@@ -4111,49 +4111,22 @@
       "fmi": 35.48
     },
     {
-      "date": "2026-10-S1",
-      "rib": 3966.33,
-      "rin": 3966.33,
-      "oro": 3399.92,
-      "divisas": 502.48,
-      "deg": 28.53,
-      "fmi": 35.4
-    },
-    {
-      "date": "2026-10-S2",
-      "rib": 4007.91,
-      "rin": 4007.91,
-      "oro": 3230.77,
-      "divisas": 714.14,
-      "deg": 27.71,
-      "fmi": 35.29
-    },
-    {
-      "date": "2026-10-S3",
-      "rib": 3977.62,
-      "rin": 3977.62,
-      "oro": 3266.13,
-      "divisas": 646.67,
-      "deg": 29.47,
-      "fmi": 35.35
-    },
-    {
-      "date": "2026-10-S4",
-      "rib": 3871.6,
-      "rin": 3871.6,
-      "oro": 3177.72,
-      "divisas": 628.97,
-      "deg": 29.51,
-      "fmi": 35.4
-    },
-    {
-      "date": "2026-10-S5",
-      "rib": 4068.47,
-      "rin": 4068.47,
-      "oro": 3148.47,
+      "date": "2026-10",
+      "rib": 3964.88,
+      "rin": 3964.88,
+      "oro": 3044.71,
       "divisas": 855.12,
-      "deg": 29.51,
-      "fmi": 35.37
+      "deg": 29.59,
+      "fmi": 35.47
+    },
+    {
+      "date": "2026-11-S1",
+      "rib": 4066.14,
+      "rin": 4066.14,
+      "oro": 3224.53,
+      "divisas": 781.14,
+      "deg": 25.17,
+      "fmi": 35.3
     }
   ]
 }
