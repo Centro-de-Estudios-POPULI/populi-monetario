@@ -8,13 +8,13 @@
     "hasta_en_bolivianos": 1984,
     "frecuencia": "Mensual",
     "identidad": "total_activo = rib + aportes_oi + otros_ext + credito_sp + credito_sf + otras_ctas",
-    "ultimo_dato": "2026-09",
+    "ultimo_dato": "2026-10",
     "primer_dato": "1977-12",
-    "observaciones": 465,
-    "total_activo_mm": 271151.89,
-    "rib_mm": 47272.07,
-    "credito_sp_mm": 199757.94,
-    "credito_sf_mm": 13651.67
+    "observaciones": 466,
+    "total_activo_mm": 270026.83,
+    "rib_mm": 47935.41,
+    "credito_sp_mm": 199107.07,
+    "credito_sf_mm": 12890.74
   },
   "series": [
     {
@@ -8851,6 +8851,25 @@
       "credito_oef": -478.79,
       "otras_ctas": 3821.94,
       "total_activo": 271151.89
+    },
+    {
+      "date": "2026-10",
+      "rib": 47935.41,
+      "oro": 36810.52,
+      "divisas": 4216.53,
+      "otros_rib": 6908.36,
+      "aportes_oi": 2678.71,
+      "otros_ext": 4008.29,
+      "credito_sp": 199107.07,
+      "credito_gc": 164345.67,
+      "credito_ss": 0.0,
+      "credito_gl": 0.0,
+      "credito_ep": 34761.4,
+      "credito_sf": 12890.74,
+      "credito_bancos": 13720.17,
+      "credito_oef": -829.43,
+      "otras_ctas": 3406.62,
+      "total_activo": 270026.83
     }
   ]
 }

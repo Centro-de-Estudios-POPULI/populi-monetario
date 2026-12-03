@@ -5,11 +5,11 @@
     "fuente": "Banco Central de Bolivia (BCB)",
     "unidad": "Millones de Bs",
     "frecuencia": "Mensual",
-    "ultimo_dato": "2026-09",
+    "ultimo_dato": "2026-10",
     "primer_dato": "1987-12",
-    "observaciones": 455,
-    "ultima_emision_mm": 106848.47,
-    "var_12m_pct": 9.2
+    "observaciones": 456,
+    "ultima_emision_mm": 106071.44,
+    "var_12m_pct": 5.6
   },
   "series": [
     {
@@ -2741,6 +2741,12 @@
       "emision": 106848.47,
       "caja_sf": 15956.9,
       "billetes": 90891.57
+    },
+    {
+      "date": "2026-10",
+      "emision": 106071.44,
+      "caja_sf": 15269.7,
+      "billetes": 90801.74
     }
   ]
 }

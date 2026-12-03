@@ -5,12 +5,12 @@
     "fuente": "Banco Central de Bolivia (BCB)",
     "unidad": "Millones de Bs",
     "frecuencia": "Mensual",
-    "ultimo_dato": "2026-09",
+    "ultimo_dato": "2026-10",
     "primer_dato": "1987-12",
-    "observaciones": 455,
-    "credito_neto_total_mm": 155380.17,
-    "credito_neto_gc_mm": 142617.32,
-    "var_12m_neto_abs": 11164.95
+    "observaciones": 456,
+    "credito_neto_total_mm": 151009.54,
+    "credito_neto_gc_mm": 139338.48,
+    "var_12m_neto_abs": 2552.66
   },
   "series": [
     {
@@ -5472,6 +5472,18 @@
       "total_bruto": 199757.94,
       "total_depositos": 44377.77,
       "total_neto": 155380.17
+    },
+    {
+      "date": "2026-10",
+      "gc_bruto": 164345.67,
+      "gc_depositos": 25007.19,
+      "gc_neto": 139338.48,
+      "ss_neto": -8103.94,
+      "gl_neto": -11150.92,
+      "ep_neto": 30925.92,
+      "total_bruto": 199107.07,
+      "total_depositos": 48097.53,
+      "total_neto": 151009.54
     }
   ]
 }
