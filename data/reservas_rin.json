@@ -5,14 +5,14 @@
     "fuente": "Banco Central de Bolivia (BCB) — Estadísticas Semanales",
     "unidad": "Millones de USD",
     "frecuencia": "Mensual + Semanal",
-    "ultimo_dato": "2026-12-S1",
+    "ultimo_dato": "2026-12-S2",
     "ultimo_mensual": "2026-11",
     "primer_dato": "1987-12",
-    "observaciones": 458,
+    "observaciones": 459,
     "observaciones_mensuales": 457,
-    "ultimo_rin": 3963.56,
-    "ultimo_rib": 3963.56,
-    "var_12m_rin_pct": 6.7
+    "ultimo_rin": 4033.68,
+    "ultimo_rib": 4033.68,
+    "var_12m_rin_pct": 8.6
   },
   "series": [
     {
@@ -4136,6 +4136,15 @@
       "divisas": 955.77,
       "deg": 25.42,
       "fmi": 34.85
+    },
+    {
+      "date": "2026-12-S2",
+      "rib": 4033.68,
+      "rin": 4033.68,
+      "oro": 2903.16,
+      "divisas": 1070.22,
+      "deg": 25.44,
+      "fmi": 34.87
     }
   ]
 }
