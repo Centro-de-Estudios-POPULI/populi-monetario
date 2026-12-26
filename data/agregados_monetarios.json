@@ -5,14 +5,14 @@
     "fuente": "Banco Central de Bolivia (BCB)",
     "unidad": "Millones de Bs",
     "frecuencia": "Mensual",
-    "ultimo_dato": "2026-10",
+    "ultimo_dato": "2026-11",
     "primer_dato": "1987-12",
-    "observaciones": 456,
-    "ultimo_m4_mm": 331290.34,
-    "var_12m_m1_pct": 8.9,
-    "var_12m_m2_pct": 11.5,
-    "var_12m_m3_pct": 9.0,
-    "var_12m_m4_pct": 8.6
+    "observaciones": 457,
+    "ultimo_m4_mm": 333521.45,
+    "var_12m_m1_pct": 10.1,
+    "var_12m_m2_pct": 12.0,
+    "var_12m_m3_pct": 9.6,
+    "var_12m_m4_pct": 9.2
   },
   "series": [
     {
@@ -3662,6 +3662,14 @@
       "m2": 217654.64,
       "m3": 330641.24,
       "m4": 331290.34
+    },
+    {
+      "date": "2026-11",
+      "billetes": 90506.46,
+      "m1": 136030.74,
+      "m2": 219604.19,
+      "m3": 332907.23,
+      "m4": 333521.45
     }
   ]
 }

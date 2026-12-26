@@ -8,14 +8,14 @@
     "hasta_en_bolivianos": 1984,
     "frecuencia": "Mensual",
     "identidad": "total_pasivo = emision + dep_bancarios + oblig_ext_cp + dep_sp_total + dep_oi + oblig_ext_mlp + otras_ctas + cdd + capital",
-    "ultimo_dato": "2026-10",
+    "ultimo_dato": "2026-11",
     "primer_dato": "1977-12",
-    "observaciones": 466,
-    "emision_mm": 106071.44,
-    "dep_sp_mm": 48097.53,
-    "dep_bancarios_mm": 80909.94,
-    "pasivos_externos_mm": 6525.97,
-    "total_pasivo_mm": 270026.83
+    "observaciones": 467,
+    "emision_mm": 105572.0,
+    "dep_sp_mm": 45282.43,
+    "dep_bancarios_mm": 81465.61,
+    "pasivos_externos_mm": 6324.22,
+    "total_pasivo_mm": 264738.85
   },
   "series": [
     {
@@ -8871,6 +8871,25 @@
       "capital": 19589.72,
       "dep_sp_total": 48097.53,
       "total_pasivo": 270026.83
+    },
+    {
+      "date": "2026-11",
+      "emision": 105572.0,
+      "dep_bancarios": 81465.61,
+      "oblig_ext_cp": 0.0,
+      "oblig_fmi": 0.0,
+      "oblig_bancos_oi": 0.0,
+      "dep_gc": 21313.8,
+      "dep_ss": 8246.4,
+      "dep_gl": 11720.63,
+      "dep_ep": 4001.6,
+      "dep_oi": 12.92,
+      "oblig_ext_mlp": 6311.3,
+      "otras_ctas": 6590.77,
+      "cdd": 0.0,
+      "capital": 19503.82,
+      "dep_sp_total": 45282.43,
+      "total_pasivo": 264738.85
     }
   ]
 }

@@ -5,19 +5,19 @@
     "fuente": "Banco Central de Bolivia (BCB)",
     "unidad": "Millones de Bs",
     "frecuencia": "Mensual",
-    "ultimo_dato": "2026-10",
+    "ultimo_dato": "2026-11",
     "primer_dato": "2001-12",
-    "observaciones": 269,
-    "base_mm": 159596.1,
-    "rin_mm": 47935.4,
-    "cred_sp_mm": 151009.5,
-    "oma_mm": 30308.4,
-    "share_rin_pct": 30.0,
-    "share_cred_sp_pct": 94.6,
-    "var_12m_base_pct": 12.8,
-    "var_12m_rin_pct": 116.5,
-    "var_12m_cred_sp_pct": 1.7,
-    "verif_dif_max_mm": 6541.3
+    "observaciones": 270,
+    "base_mm": 161223.5,
+    "rin_mm": 43961.3,
+    "cred_sp_mm": 154771.4,
+    "oma_mm": 28696.9,
+    "share_rin_pct": 27.3,
+    "share_cred_sp_pct": 96.0,
+    "var_12m_base_pct": 14.2,
+    "var_12m_rin_pct": 96.5,
+    "var_12m_cred_sp_pct": 3.5,
+    "verif_dif_max_mm": 9602.5
   },
   "series": [
     {
@@ -2978,6 +2978,17 @@
       "otras": -21931.1,
       "billetes": 90801.7,
       "reservas_bancarias": 62253.1
+    },
+    {
+      "date": "2026-11",
+      "base": 161223.5,
+      "rin": 43961.3,
+      "cred_sp": 154771.4,
+      "cred_bancos": 11006.9,
+      "oma": 28696.9,
+      "otras": -19819.2,
+      "billetes": 90506.5,
+      "reservas_bancarias": 61114.5
     }
   ]
 }
